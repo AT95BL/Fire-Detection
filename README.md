@@ -22,7 +22,7 @@ An intelligent, multi-sensor fire detection system simulated locally with Python
 
 > Virtual alarm — console subscriber reacting to MQTT messages
 
-![Virtual alarm](screenshots/virtual-alarm.png)
+![Virtual alarm](screenshots/dashboard-virtual-alarm.png)
 
 ---
 
